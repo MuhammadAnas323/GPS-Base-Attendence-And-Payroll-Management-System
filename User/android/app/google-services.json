@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864796046490",
+    "project_id": "fir-task-f505a",
+    "storage_bucket": "fir-task-f505a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864796046490:android:e3b8caa13576ee31cc1b23",
+        "android_client_info": {
+          "package_name": "com.example.attendance_payroll_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFVw6dFEXPQlEyr2WO_NCTI5PuBqGIN5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
